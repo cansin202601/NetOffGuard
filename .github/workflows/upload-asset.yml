@@ -1,0 +1,20 @@
+name: Upload Release Asset
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'release-tmp/**'
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload zip to v1.1.0 release
+        run: gh release upload v1.1.0 release-tmp/NetOffGuard-v1.1.0-win32.zip --clobber
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
