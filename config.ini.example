@@ -1,0 +1,17 @@
+; NetOffGuard 断网关机助手配置示例
+; 程序内修改设置会自动覆盖本文件；可将本文件复制为 config.ini 放在 exe 同目录
+; PingTargets: 检测地址，多个用逗号分隔，任一连通即视为联网。留空则自动使用网关 IP
+; CheckIntervalSec: 断网检测间隔（秒）
+; FailThreshold: 连续失败几次判定为断网
+; RecoveryMinutes: 断网关机时长/网络恢复期（分钟，最小 3）
+; ShutdownCountdownSec: 关机倒计时（秒），期间联网可取消
+; DryRun: 演练模式，True 时到点只记录日志不真正关机
+PingTargets=
+CheckIntervalSec=60
+FailThreshold=2
+RecoveryMinutes=5
+ShutdownCountdownSec=30
+ForceCloseApps=False
+AutoStart=False
+StartMinimized=False
+DryRun=False

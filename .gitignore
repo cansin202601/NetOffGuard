@@ -1,0 +1,20 @@
+# 运行时生成
+config.ini
+运行日志.log
+*.log
+
+# 编译中间产物
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# 本地备份 / 打包 / 编辑器文件
+*_备份*
+*.rar
+*.zip
+*.miora
+.vscode/
+.idea/
